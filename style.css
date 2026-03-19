@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000; 
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  .card {
+    width: 100vw; 
+    height: 100vh; 
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    box-sizing: border-box;
+  }
+  
+  h1 {
+    font-size: 50px;
+    margin: 10px 0 5px;
+  }
+  
+  .sub {
+    font-size: 25px;
+    color: #aaa;
+  }
+  
+  .linha {
+    width: 70%;
+    height: 1px;
+    background-color: #aaa;
+    margin: 10px auto;
+  }
+  
+  .descricao {
+    font-size: 20px;
+    width: 55%;
+    margin: 10px auto;
+    line-height: 1.5;
+    color: #ddd;
+  }
+  
+  img {
+    width: 420px;
+    height: auto;
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+  }
+  
+  .contato {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 12px;
+    color: #ccc;
+  }
